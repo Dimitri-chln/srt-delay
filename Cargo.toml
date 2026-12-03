@@ -1,6 +1,7 @@
 [package]
 name = "srt-delay"
 version = "1.0.2"
+description = "Shift all subtitles in a SRT file"
 edition = "2024"
 authors = ["Dimitri-Chln <dimitri@mayze.xyz>"]
 repository = "https://github.com/Dimitri-chln/srt-delay.git"
